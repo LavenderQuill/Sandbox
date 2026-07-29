@@ -1,1 +1,1 @@
-Yoka est l'un des mecs les plus drôles que j'ai rencontré.
+Yokasashii est l'un des mecs les plus drôles que j'ai rencontré.
